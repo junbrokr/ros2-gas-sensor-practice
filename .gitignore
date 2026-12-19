@@ -1,0 +1,9 @@
+build/
+install/
+log/
+logs/
+bags/
+gas_bag/
+__pycache__/
+*.pyc
+*.egg-info/
